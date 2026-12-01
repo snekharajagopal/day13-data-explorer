@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Data Explorer</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="page-header">
+      <div class="header-content">
+        <h1>Data Explorer</h1>
+        <p>Discover, search, and explore products.</p>
+      </div>
+    </header>
+
+    <main class="page-container">
+      <section class="controls">
+        <div class="control-group">
+          <label for="searchInput">Search products</label>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Search by product name..."
+          />
+        </div>
+
+        <div class="control-group">
+          <label for="categoryFilter">Category</label>
+          <select id="categoryFilter">
+            <option value="all">All categories</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="sortSelect">Sort by price</label>
+          <select id="sortSelect">
+            <option value="default">Default order</option>
+            <option value="low-high">Price: low to high</option>
+          </select>
+        </div>
+      </section>
+
+      <div class="results-heading">
+        <h2>Products</h2>
+        <p id="statusMessage">Products will appear here.</p>
+      </div>
+
+      <section id="productsContainer" class="products-grid"></section>
+
+      <nav class="pagination">
+        <button id="previousButton" type="button" disabled>Previous</button>
+
+        <span id="pageInfo">Page 1</span>
+
+        <button id="nextButton" type="button" disabled>Next</button>
+      </nav>
+    </main>
+    <script src="script.js" defer></script>
+  </body>
+</html>
